@@ -1,8 +1,5 @@
 # Welcome to the testgit wiki!
 
-## My first github project.
-### Testgit
-
 Testgit is the first test project made by me.
 
 The project containts
